@@ -54,9 +54,9 @@ Time to process a range of 5 elements with std::deque: 14.000 us
 
 ### How AI was used
 
+This is the module where I used AI the most: many parts of the code were generated with it. The prompts I kept show some of these uses:
+
 - Project setup: creating the folders, empty files and Makefiles of exercises 01 and 02 ([prompt](create%20c++%20dirs%20and%20files.md)).
 - Review: checking exercises 01 and 02 against the subject, without rewriting the code ([ex01](ex01/REVIEW_PROMPT.md), [ex02](ex02/REVIEW_PROMPT.md)).
 - Algorithm: checking the logic of the merge-insertion sort and asking how to pass the main chain between recursive steps ([prompt](ex02/IA%20prompt%20to%20check%20the%20algo.md)).
-- This README was drafted with Claude (Anthropic) from the source code and the subject.
-
-<!-- TODO (bkaras-g): the 42 subject asks how AI was used, for which tasks and which parts. Complete this section before merging. -->
+- README: drafted with Claude (Anthropic) from the source code and the subject.
